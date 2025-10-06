@@ -1,0 +1,12 @@
+pandas
+re
+wordcloud  
+urlextract
+emoji
+pandas
+collections  
+streamlit 
+numpy 
+matplotlib
+urlextract 
+preprocessing  preprocess
